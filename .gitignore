@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+.env.*
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# local env
+/mnt/data/
